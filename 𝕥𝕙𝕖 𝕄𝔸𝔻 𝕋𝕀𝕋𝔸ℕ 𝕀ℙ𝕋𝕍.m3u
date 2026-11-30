@@ -685,11 +685,14 @@ https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="Cara a Cara®" tvg-logo="https://i.postimg.cc/rw0LZqyK/PSOEvs-PP.png" group-title="Movies",🇪🇸 Cara a Cara 1® (2026)
+#EXTINF:-1 tvg-id="" tvg-name="CARA a CARA 1®" tvg-logo="https://i.postimg.cc/rw0LZqyK/PSOEvs-PP.png" group-title="Movies",🇪🇸 #CARA a CARA 1® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/dd4bc940-528f-4559-a852-41afdb39cd47/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Cuatro a Cara®" tvg-logo="https://i.postimg.cc/2jxc4YPs/Debate-a-Cuatro.png" group-title="Movies",🇪🇸 Cara a Cara 2® (2026)
+#EXTINF:-1 tvg-id="" tvg-name="CARA a CARA 2®" tvg-logo="https://i.postimg.cc/2jxc4YPs/Debate-a-Cuatro.png" group-title="Movies",🇪🇸 #CARA a CARA 2® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/1b0cac79-e1f4-4f11-ae55-b4ebd3b5b59f/play_1080p.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="#ELECCIONES®" tvg-logo="https://i.postimg.cc/2jxc4YPs/Debate-a-Cuatro.png" group-title="Movies",🇪🇸 #ELECCIONES® (2026)
+https://vz-8fe26208-8ed.b-cdn.net/d2e59758-58a7-474d-bc2c-476f20989662/play_720p.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="Akira® (1988)" tvg-logo="https://i.postimg.cc/WzKwH87z/Akira84.png" group-title="Movies",Akira® (1988)
 https://vz-8fe26208-8ed.b-cdn.net/e2589d51-6302-4535-8abb-a0debd805cb6/playlist.m3u8
@@ -723,6 +726,9 @@ https://vz-8fe26208-8ed.b-cdn.net/ed180dd3-9d2e-4578-b8f8-bf76d0692787/playlist.
 
 #EXTINF:-1 tvg-id="" tvg-name="E.T.® (1982)" tvg-logo="https://i.postimg.cc/P5Vtn6K5/ET.png" group-title="Movies",E.T.® (1982)
 https://vz-8fe26208-8ed.b-cdn.net/d9bea65e-e41a-4e5a-9e55-f631946ebb9c/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Fall 2: Deadpoint® (2026)" tvg-logo="https://i.postimg.cc" group-title=",Fall 2: Deadpoint® (2026)
+https://api.vidpop.st/v2/x/Dy0a5bZvWcCqRQBVfbFt_jTT6wWtO2IwcUnYvnJ5VGBTijZ3TGknJnx2kjouX6ZeApqhIx8JRhatgJjyEyYJJHG9m-99itFKVXY3Gxf6P-0SGuqL9uFluureCrQB_EpPLLwnrWqcZ6-Vdaxy2vl9Kf36GzDOMdmTf6fRKDR-OmmVrnSrFc9TYJp3imrm0rZcWaGEusI6IJwH0nNLZcAITocrK7qN2F09iOoY9tjp_xsLumL2yWrlhX4fn3PSpO1wsyqpGJGG-q2E0uvWHz0BiwO_Nat4vuTYAyku5V6SgOgfqF4uW2q0jLC7YygZuJPOH5MyuYo8SFmhLkqukIiVh1EUrZW1VCe8uqxq_lNaJVj5B_tGkldlNjBct6prNLg8bWqRNWZLCP8YWk5cTj82ZiCZDgO0AR1r6dZrVylQWrqwlr1s8H3Fo8wtKC26L5dlsMt8r6wM8uEB8NfFPsS0C5a_NaipuZ4n08g/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Heart of the Beast® (2026)" tvg-logo="https://i.postimg.cc/LX2VGLN9/Heartfthbeast.png" group-title="Movies",Heart of the Beast® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/07d08787-33aa-417b-b2d5-edfa713b7369/playlist.m3u8
