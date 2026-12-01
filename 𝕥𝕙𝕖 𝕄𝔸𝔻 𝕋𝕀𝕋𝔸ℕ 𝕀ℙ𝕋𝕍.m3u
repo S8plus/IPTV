@@ -88,13 +88,13 @@ http://170.83.49.66:8083/AEHD/index.m3u8
 #EXTINF:-1 tvg-id="99951471" tvg-name="A&E" tvg-logo="https://i.postimg.cc/d1T7wzSJ/A-E.png" group-title="",🇧🇷 A&E®
 https://cdn-5.nxplay.com.br/AeE_BRASIL/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="99951471" tvg-name="AMC" tvg-logo="https://i.postimg.cc/J0YYWHyy/AMC-350x512.png" group-title="",🇧🇷 AMC®
+#EXTINF:-1 tvg-id="99951471" tvg-name="AMC" tvg-logo="https://i.postimg.cc/L4v814Kn/Amc.png" group-title="",🇧🇷 AMC®
 https://cdn-5.nxplay.com.br/AMC_BRASIL/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-ID="Animal Planet" tvg-name="Animal Planet" tvg-logo="https://i.postimg.cc/YCqCgx2Z/Animal-Planet-2004-00.png" group-title="",🇧🇷 Animal Planet®
 https://cdn-5.nxplay.com.br/ANIMAL_PLANET/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="99951471" tvg-name="AXN" tvg-logo="https://i.postimg.cc/k48pKgpr/AXN-350x622.png" group-title="",🇧🇷 AXN®
+#EXTINF:-1 tvg-id="99951471" tvg-name="AXN" tvg-logo="https://i.postimg.cc/Kjm4yRX8/AXN-350.png" group-title="",🇧🇷 AXN®
 https://cdn-5.nxplay.com.br/AXN/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-ID="Cinemax" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png" group-title="",🇺🇸 CINEMAX®
