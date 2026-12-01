@@ -730,6 +730,9 @@ https://vz-8fe26208-8ed.b-cdn.net/d9bea65e-e41a-4e5a-9e55-f631946ebb9c/playlist.
 #EXTINF:-1 tvg-id="" tvg-name="Fall 2: Deadpoint® (2026)" tvg-logo="https://i.postimg.cc/GtK0BQ7P/FALL-2.png" group-title=",Fall 2: Deadpoint® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/3286e319-2078-4c77-84f8-6c8d95ac402f/play_1080p.mp4
 
+#EXTINF:-1 tvg-id="" tvg-name="Fist of Fury" tvg-logo="https://i.postimg.cc/W4H0BJ7h/Fist-of-Fury.png" group-title=",Fist of Fury® (1972)
+https://vz-8fe26208-8ed.b-cdn.net/73ba14fb-44d7-47dd-8e7f-25c8999dbe46/play_1080p.mp4
+
 #EXTINF:-1 tvg-id="" tvg-name="Heart of the Beast® (2026)" tvg-logo="https://i.postimg.cc/LX2VGLN9/Heartfthbeast.png" group-title="Movies",Heart of the Beast® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/07d08787-33aa-417b-b2d5-edfa713b7369/playlist.m3u8
 
@@ -802,7 +805,7 @@ http://pilarika.no-ip.org/Cine/Cine_31/099_-_Siete_Novias_Para_Siete_Hermanos.mp
 #EXTINF:-1 tvg-id="" tvg-name="Spider Island®" tvg-logo="https://i.postimg.cc/VkmnMxpV/Spider-Island.png" group-title="Movies",Spider Island® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/d5d00af4-0734-4bb3-8516-467d98a27aaa/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Spider-man,a brand new day" tvg-logo="https://i.postimg.cc/Fz5gnF1C/Spiderman-wavvy-400px.png" group-title="Movies",Spider-man,a brand new day® (2026)
+#EXTINF:-1 tvg-id="" tvg-name="Spider-man,a brand new day" tvg-logo="https://i.postimg.cc/Fz5gnF1C/Spiderman-wavvy-400px.png" group-title="Movies",Spider-man a brand new day® (2026)
 https://vz-8fe26208-8ed.b-cdn.net/4570af6d-15f1-40ea-be57-976253e6f435/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Supergirl" tvg-logo="https://i.postimg.cc/D0s8Jt59/Supergirl.png" group-title="Movies",Supergirl® (2026)
@@ -819,6 +822,12 @@ https://vz-8fe26208-8ed.b-cdn.net/419071c7-4bf1-4be1-8857-4bfde6c763be/playlist.
 
 #EXTINF:-1 tvg-id="" tvg-name="The Lord of the Rings" tvg-logo="https://i.postimg.cc/SR8dThPZ/the-Lord-of-the-Rings-00.png" group-title="Movies",The Lord of the Rings® (2001)
 https://vz-8fe26208-8ed.b-cdn.net/fe37bf70-a82d-41d0-b49d-e3b36b4f8c1c/play_1080p.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="The Ruins" tvg-logo="https://i.postimg.cc/hv99JLJx/the-Ruins.png" group-title="Movies",The Ruins® (2008)
+https://vz-8fe26208-8ed.b-cdn.net/f0fcac96-79a9-465e-9f5f-7d42abce9b2b/play_1080p.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="The Ruins 2" tvg-logo="https://i.postimg.cc/13JFFY42/the-Ruins.png" group-title="Movies",The Ruins 2® (2010)
+https://vz-8fe26208-8ed.b-cdn.net/6778c909-b432-46f1-84a7-8ac1f9922927/play_1080p.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="Ultimos dias en el Desierto" tvg-logo="https://i.postimg.cc/j252vs4c/Ultimos-dias-en-el-Desierto.png" group-title="Movies",Ultimos dias en el Desierto® (2015)
 https://vz-8fe26208-8ed.b-cdn.net/a31835c6-1bed-49cf-89d8-0874c94f0d93/playlist.m3u8
@@ -854,6 +863,9 @@ https://vz-8fe26208-8ed.b-cdn.net/61ba4d0d-f2ed-4fb7-8420-3850caeb2de4/playlist.
 
 #EXTINF:-1 tvg-id="" tvg-name="Generation Iron 5® (2023)" tvg-logo="https://i.postimg.cc/bNv5DN3Q/Generationronersia.png" group-title="Movies",🇺🇸 Generation Iron 5® (2023)
 https://vz-8fe26208-8ed.b-cdn.net/6ea66fd3-f095-4819-8678-df8aab2cd235/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="GASPARI" tvg-logo="https://i.postimg.cc/pr6TTDps/GASPARI.png" group-title="Movies",GASPARI® (2019)
+https://vz-8fe26208-8ed.b-cdn.net/f6767e80-d6bc-4e37-839b-b80dedaf8a39/play_720p.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="the RAW Story® (2024)" tvg-logo="https://i.postimg.cc/JzwjnV72/the-RAW-Story.png" group-title="Movies",🇺🇸 the RAW Story® (2024)
 https://vz-8fe26208-8ed.b-cdn.net/668ac0fd-b944-4f8a-860f-08f71c302de8/playlist.m3u8
