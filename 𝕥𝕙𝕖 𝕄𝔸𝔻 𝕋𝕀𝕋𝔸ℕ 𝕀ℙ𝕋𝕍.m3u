@@ -67,18 +67,6 @@ https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/KcQQXDrv/La-Otra-2025-786x800p-0.png" group-title="",🇪🇸 LA OTRA® 🔒
 https://live.telemadrid.cross-media.es/6389770474112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNDc0MTEyIn0.1KSxZK60xNAZZsa7dbYR8Equ8aG930d6qFDsYKUmmdE/playlist-hls.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/k5s0r2pp/Caza-y-Pesca-728p-1.png" group-title="",🇵🇹 Caza y Pesca®
-https://operator2.barfik.org/live/1dtv46497u/tui6w19297/1688794.m3u8
-
-#EXTINF:-1 tvg-ID="cnn.brasil.br" tvg-name="CNN Brasil" tvg-logo="https://i.postimg.cc/WzZ9wyrq/CNN-Brasil-2026-512x342p-1.png" group-title="",🇧🇷 CNN Brasil®
-http://play.dnsrot.vip/live/vanessanook/vinr390x8y/74790.m3u8
-
-#EXTINF:-1  tvg-id="CNNPortugal.pt" tvg-logo="https://i.postimg.cc/nczrMt4Q/CNN-Portugal-2026-512x355p-01.png" group-title="",🇵🇹 CNN Portugal®
-https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
-
-#EXTINF:-1 tvg-id="cnn.en.espanol.br" tvg-name="CNN Espanhol HD" tvg-logo="https://i.imgur.com/50cg2k5.png" group-title="",🇺🇸 CNN®
-http://play.dnsrot.vip/live/vanessanook/vinr390x8y/81018.m3u8
-
 #EXTINF:-1 tvg-id="Euronews.es" tvg-name="Euronews" tvg-logo="https://i.postimg.cc/rsksQBLH/EURONEWS-2026-512x512p-01.png" group-title="",🇪🇸 EURONEWS®
 https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
 
@@ -276,6 +264,12 @@ https://rds3gen.desdeparaguay.net/gentv/gentv_int_baja/chunklist_w1372937118.m3u
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://servidor.vivatele.com/tv/logos/geekdot.jpeg" group-title="",🇧🇷 GEEKDOT®
 http://gerenciar.vivatele.com/viva_padrao/viva2384/71.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/k5s0r2pp/Caza-y-Pesca-728p-1.png" group-title="",🇵🇹 Caza y Pesca®
+https://operator2.barfik.org/live/1dtv46497u/tui6w19297/1688794.m3u8
+
+#EXTINF:-1  tvg-id="CNNPortugal.pt" tvg-logo="https://i.postimg.cc/nczrMt4Q/CNN-Portugal-2026-512x355p-01.png" group-title="",🇵🇹 CNN Portugal®
+https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
 
 #EXTINF:-1 tvg-id="canalnoshd.pt" tvg-name="PORTUGALⱽᴵᴾ ᴿᴬᵂ" tvg-logo="https://i.postimg.cc/VN0Cptv9/NOS-728p-1.png" group-title="",🇵🇹 CANAL NOS®
 https://operator2.barfik.org/live/1dtv46497u/tui6w19297/1688864.m3u8
