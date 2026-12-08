@@ -95,13 +95,16 @@ http://play.dnsrot.vip/live/vanessanook/vinr390x8y/36986.m3u8
 https://huhu.to/play/4077015271/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/bNbVnnft/Discovery-ID-XXVI-512x310p-01.png" group-title="",🇧🇷 DISCOVERY ID®
-http://play.dnsrot.vip/live/vanessanook/vinr390x8y/37114.m3u8
+https://170.83.16.50/DISCOVERY_ID/index.m3u8
 
 #EXTINF:-1 tvg-ID="Discovery" tvg-name="Discovery" tvg-logo="https://i.postimg.cc/d1m0YRH4/DISCOVERY-Channel-GIF-2024-0.gif" group-title="",🇧🇷 DISCOVERY®
 https://cdn-5.nxplay.com.br/DISCOVERY_CHANNEL/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/TwRG5vKc/Discovery-H-H.png" group-title="",🇧🇷 DISCOVERY H&H®
 https://cdn-5.nxplay.com.br/DISCOVERY_HH/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/4dNkH7P9/Discover-Science.png" group-title="",🇧🇷 DISCOVERY SCIENCE®
+https://170.83.16.50/DISCOVERY_SCIENCE/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/gjG3XjpZ/Discove-Theater.png" group-title="",🇧🇷 DISCOVERY THEATER®
 https://cdn-5.nxplay.com.br/DISCOVERY_THEATER/tracks-v1a1/mono.m3u8
@@ -251,10 +254,10 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 http://gerenciar.vivatele.com/viva_padrao/viva2384/73.m3u8
 
 #EXTINF:-1 tvg-id="Cazé TV" tvg-name="Cazé TV" tvg-logo="https://i.postimg.cc/NFr8qpkF/Caze-TV-2026-512x278p-01.png" group-title="",🇧🇷 Cazé TV®
-http://138.204.86.4:8080/CAZE_TV/playlist.m3u8
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GE TV" tvg-name="GE TV" tvg-logo="https://i.postimg.cc/HxsGGvLc/GE-TV-2026-512p-01.png" group-title="",🇧🇷 GE TV®
-http://play.dnsrot.vip/live/vanessanook/vinr390x8y/956911.m3u8
+https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/nhQ02H7F/GEN-TV-2025-512-X512p-1png.png" group-title="",🇦🇷 GENTV®
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
@@ -297,6 +300,9 @@ https://sitv.ru/vgtrk/stv.m3u8
 
 #EXTINF:-1 tvg-id="KINOTEATR" tvg-name="KINOTEATR" tvg-logo="https://i.postimg.cc/W4bXrnP8/KINOTHEATR.png" group-title="",🇷🇺 KINOTEATR® 🇺🇿
 https://tv.mtrk.my/api/stream/11/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/J4Wwj2pM/Canal-Action.png" group-title="",🇩🇪 CANAL+®
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.postimg.cc/SN8wtQ3z/ORF-III-2026-728x284p-01.png" group-title="",🇩🇪 ORF III® 🔒
 https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
